@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Omnibar — a headless, parametric command palette</title>
+  </head>
+  <body>
+    <!-- The host page is just a backdrop. The palette mounts as a portable
+         overlay; the inspector below renders the SAME headless state a second
+         way — the clearest proof the component is truly headless. -->
+    <div id="stage">
+      <header class="stage-hint">
+        <span class="brand">omnibar</span>
+        <span class="kbd-hint">press <kbd>⌘</kbd><kbd>K</kbd> to summon</span>
+        <p class="tagline">
+          A headless, parametric command palette. Type to search, drill into
+          groups to any depth, and adjust live parameters — sliders, steppers,
+          toggles, choices — all driven by one render-agnostic kernel.
+        </p>
+
+        <!-- Live headless-state inspector -->
+        <div class="inspector" id="inspector">
+          <h4>headless state · live</h4>
+          <div class="row"><span class="k">phase</span><span class="v" data-f="phase">idle</span></div>
+          <div class="row"><span class="k">mode</span><span class="v" data-f="mode">—</span></div>
+          <div class="row"><span class="k">path</span><span class="v crumb" data-f="crumb">—</span></div>
+          <div class="row"><span class="k">query</span><span class="v" data-f="query">—</span></div>
+          <div class="row"><span class="k">selected</span><span class="v" data-f="selected">—</span></div>
+          <div class="row"><span class="k">candidates</span><span class="v" data-f="count">—</span></div>
+          <div class="row"><span class="k">values</span><span class="v" data-f="values">{}</span></div>
+        </div>
+      </header>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

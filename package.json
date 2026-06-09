@@ -1,0 +1,19 @@
+{
+  "name": "omnibar",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "A universal, solve-once NLPCLI command palette. Headless kernel + render adapters.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  },
+  "dependencies": {
+    "@phosphor-icons/web": "^2.1.2"
+  }
+}
